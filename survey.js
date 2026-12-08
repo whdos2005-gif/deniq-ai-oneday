@@ -26,7 +26,7 @@ const DEFAULT_AI_TASK_OPTIONS = Object.freeze([
   { value: "agent-automation", label: "에이전트·자동화" },
 ]);
 
-export const SESSION_IDS = Object.freeze(["2026-11-08"]);
+export const SESSION_IDS = Object.freeze(["2026-12-13", "2026-12-27"]);
 export const SURVEY_FIELDS = ["sessionId", "name", "age", "occupation", "aiExperience", "learningGoals"];
 const TOTAL_STEPS = SURVEY_FIELDS.length;
 
